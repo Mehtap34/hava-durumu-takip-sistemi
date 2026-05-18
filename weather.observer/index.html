@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Hava Durumu Takip Sistemi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="effect"></div>
+
+<div class="app">
+    <h1>🌦️ Hava Durumu Takip Sistemi</h1>
+    <p class="subtitle">Anlık hava durumu, tahminler, grafik, harita ve akıllı öneriler</p>
+
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Şehir giriniz">
+        <button onclick="updateWeather()">Ara</button>
+        <button onclick="getLocationWeather()">📍 Konumum</button>
+        <button onclick="addFavorite()">⭐ Favoriye Ekle</button>
+    </div>
+
+    <div id="loading"></div>
+
+    <div class="small-panels">
+        <div>
+            <h3>⭐ Favoriler</h3>
+            <div id="favorites"></div>
+        </div>
+
+        <div>
+            <h3>🕘 Son Aramalar</h3>
+            <div id="history"></div>
+        </div>
+    </div>
+
+    <div class="cards">
+        <div class="card" id="weather"></div>
+        <div class="card" id="details"></div>
+        <div class="card" id="notification"></div>
+        <div class="card" id="suggestion"></div>
+        <div class="card" id="alert"></div>
+    </div>
+
+    <h2>⏰ Saatlik Tahmin</h2>
+    <div class="forecast" id="hourly"></div>
+
+    <h2>📅 5 Günlük Tahmin</h2>
+    <div class="forecast" id="forecast"></div>
+
+    <h2>📊 Saatlik Sıcaklık Grafiği</h2>
+    <div class="chart-card">
+        <canvas id="weatherChart"></canvas>
+    </div>
+
+    <h2>🗺️ Harita</h2>
+    <div class="map-card">
+        <iframe id="mapFrame"></iframe>
+    </div>
+
+    <h2>Güncelleme Geçmişi</h2>
+    <div class="log-card" id="log"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
